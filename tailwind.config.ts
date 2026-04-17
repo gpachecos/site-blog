@@ -5,6 +5,7 @@ export default {
 	content: [
 		'./src/pages/**/*.{js,ts,jsx,tsx,mdx}',
 		'./src/components/**/*.{js,ts,jsx,tsx,mdx}',
+		'./src/templates/**/*.{js,ts,jsx,tsx,mdx}',
 		'./src/app/**/*.{js,ts,jsx,tsx,mdx}'
 	],
 	theme: {
@@ -46,7 +47,7 @@ export default {
 				sm: 'calc(0.5rem - 4px)'
 			},
 			fontFamily: {
-				'pt-sans': ['PT Sans Caption', 'sans-serif'],
+				sans: ['PT Sans Caption', 'sans-serif'],
 				inter: ['Inter', 'sans-serif']
 			},
 			fontSize: {
@@ -61,10 +62,12 @@ export default {
 				'body-md': ['16px', { lineHeight: '24px', fontWeight: '400' }],
 				'body-sm': ['14px', { lineHeight: '21px', fontWeight: '400' }],
 				'body-xs': ['12px', { lineHeight: '18px', fontWeight: '400' }],
-				// 'body-tag': [
-				// 	'12px',
-				// 	{ lineHeight: '14.4px', fontWeight: '500', letterSpacing: '0.6px' }
-				// ],
+
+				// Body tag
+				'body-tag': [
+					'12px',
+					{ lineHeight: '14.4px', fontWeight: '500', letterSpacing: '0.6px' }
+				],
 
 				// Action - Inter
 				'action-md': ['16px', { lineHeight: '24px', fontWeight: '500' }],
